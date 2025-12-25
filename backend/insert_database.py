@@ -6,7 +6,7 @@ import random
 conn = mysql.connector.connect(
     host="localhost",
     user="root",
-    password="nishan123",  # Change to your MySQL password
+    password="nihal1219",  # Change to your MySQL password
     database="hr_office_db"
 )
 

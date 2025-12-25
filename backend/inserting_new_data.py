@@ -33,7 +33,7 @@ try:
     conn = mysql.connector.connect(
         host="localhost",
         user="root",
-        password="nishan123",
+        password="nihal1219",
         database="hr_office_db"
     )
     cursor = conn.cursor()
