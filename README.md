@@ -79,7 +79,7 @@ A full-featured **Office Employee Management System** built with **Django REST F
 ### 1️⃣ Clone the Repository
 
 ```bash
-git clone https://github.com/mdnishanchowdhury/office_management_system
+git clone https://github.com/nihalc1219/office_management_system
 cd office_management_system
 ```
 
